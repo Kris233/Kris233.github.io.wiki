@@ -38,10 +38,11 @@
 </div>
 
 ### 3.原型图设计
-#### 3.1.
+#### 3.1.商品＋卡包模式
 <div  align="center">  
 <img src="https://i0.hdslb.com/bfs/album/ed2d59bced48484d5b2238b38ac626c1d1eceb03.png@1e_1c.webp" alt="Order too much food for herself" height="900" align="bottom" />
 </div>
+为增强每张卡之间的联系和促进每种卡之间用户的转化，
 
 
 
