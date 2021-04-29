@@ -14,7 +14,6 @@
 # Prototype
 [1. Prototype Iteration](https://github.com/phthisic/EATUP/wiki/04-Prototype-iteration)  
 [2. Functional Prototype](https://github.com/phthisic/EATUP/tree/master/EATUP)  
-# Team Member
-[Team Contribution](https://github.com/phthisic/EATUP/wiki/05-Team-Contribution)
+
 # Reference
 [Reference](https://github.com/phthisic/EATUP/wiki/Reference)
