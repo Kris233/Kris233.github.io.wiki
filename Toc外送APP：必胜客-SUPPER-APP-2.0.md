@@ -42,7 +42,15 @@
 <div  align="center">  
 <img src="https://i0.hdslb.com/bfs/album/ed2d59bced48484d5b2238b38ac626c1d1eceb03.png@1e_1c.webp" alt="Order too much food for herself" height="900" align="bottom" />
 </div>
-为增强每张卡之间的联系和促进每种卡之间用户的转化，
 
+* 为增强每张卡之间的联系和促进每种卡之间用户的转化，原型将每种卡竖向叠加在一起，让用户可以同时关注多张卡面，方便用户进行多选结算的操作。
+* 上下滑动/点选切换的方式与普遍用户习惯不符，容易给用户造成陌生感，需要额外的时间成本去熟悉界面，延长结算时间。
 
+#### 3.1.商品＋卡包+积分模式
+<div  align="center">  
+<img src="https://i0.hdslb.com/bfs/album/487c2d6adb7aefacd820ecde69aa8263d5032f6f.png@1e_1c.webp" alt="Order too much food for herself" height="900" align="bottom" />
+</div>
+
+* 整合积分页面，让用户直观感受到购卡这一行为造成的积分上涨。
+* 会在一定程度上影响卡面的图案展示，不利于用户对每种卡形成稳定的认知。
 
