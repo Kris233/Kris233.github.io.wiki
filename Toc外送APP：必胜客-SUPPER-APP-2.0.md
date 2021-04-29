@@ -1,7 +1,19 @@
-### Promotional Material 
-[Prototype video](https://www.youtube.com/watch?v=EMolPWj0D3Y&feature=youtu.be)  
-# Project Overview
-[1. Proposal](https://github.com/phthisic/EATUP/wiki/01-Proposal)  
-[2. Project Overview](https://github.com/phthisic/EATUP/wiki/02-Project-Overview)  
-# Design Process 
-[Design Process](https://github.com/phthisic/EATUP/wiki/03-Design-Process)  
+# APP 2.0
+### 1.整体逻辑
+<div  align="center">  
+<img src="https://i0.hdslb.com/bfs/album/ec3deed5915f89111dfa6aaad7a0ddc8e1244d26.png@1e_1c.webp" alt="Order too much food for herself" height="700" align="bottom" />
+</div>
+
+* 主要负责我的 - 资产 - prime部分
+
+### 2.Prime走查
+#### 2.1.专属特权分析
+<div  align="center">  
+<img src="https://i0.hdslb.com/bfs/album/98034f43c7973d620f49a3dbe9a295834a40c128.jpg@1e_1c.webp" alt="Order too much food for herself" height="300" align="bottom" />
+</div>
+
+<div  align="center">  
+<img src="https://i0.hdslb.com/bfs/album/0a11a828d667551b456c73a88fa2472a6e8ac625.png@1e_1c.webp" alt="Order too much food for herself" height="300" align="bottom" />
+</div>
+
+
