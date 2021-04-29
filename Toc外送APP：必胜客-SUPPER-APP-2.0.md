@@ -36,3 +36,12 @@
 <div  align="center">  
 <img src="https://i0.hdslb.com/bfs/album/31a4662da5ea9a3a8e4c2234c6e351f08f301d31.jpg@1e_1c.webp" alt="Order too much food for herself" height="300" align="bottom" />
 </div>
+
+### 3.原型图设计
+#### 3.1.
+<div  align="center">  
+<img src="https://i0.hdslb.com/bfs/album/ed2d59bced48484d5b2238b38ac626c1d1eceb03.png@1e_1c.webp" alt="Order too much food for herself" height="900" align="bottom" />
+</div>
+
+
+
