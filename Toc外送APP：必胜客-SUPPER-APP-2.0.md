@@ -9,11 +9,14 @@
 ### 2.Prime走查
 #### 2.1.专属特权分析
 <div  align="center">  
-<img src="https://i0.hdslb.com/bfs/album/98034f43c7973d620f49a3dbe9a295834a40c128.jpg@1e_1c.webp" alt="Order too much food for herself" height="300" align="bottom" />
+<img src="https://i0.hdslb.com/bfs/album/98034f43c7973d620f49a3dbe9a295834a40c128.jpg@1e_1c.webp" alt="Order too much food for herself" height="200" align="bottom" />
 </div>
 
 <div  align="center">  
 <img src="https://i0.hdslb.com/bfs/album/0a11a828d667551b456c73a88fa2472a6e8ac625.png@1e_1c.webp" alt="Order too much food for herself" height="300" align="bottom" />
 </div>
 
+<div  align="center">  
+<img src="https://i0.hdslb.com/bfs/album/0a11a828d667551b456c73a88fa2472a6e8ac625.png@1e_1c.webp" alt="Order too much food for herself" height="300" align="bottom" />
+</div>
 
