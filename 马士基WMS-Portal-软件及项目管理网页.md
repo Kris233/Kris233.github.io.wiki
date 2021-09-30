@@ -14,5 +14,8 @@
 ![](https://images.weserv.nl/?url=https://article.biliimg.com/bfs/article/f78cf1539d9ad14d02e7c2b8c85144ae99d10da6.png@1e_1c.webp)
 ![](https://images.weserv.nl/?url=https://article.biliimg.com/bfs/article/7319e88e6326b72d9306f3d1fdff9d7398695f8f.png@1e_1c.webp)
 
+# 3.动效展示页
+<div  align="center">  
 
-
+<img src="https://images.weserv.nl/?url=https://article.biliimg.com/bfs/article/10dd8aca5467c907ae0156d5ae85cbdba157fcb0.png" alt="" height="400" align="bottom" />
+</div>
