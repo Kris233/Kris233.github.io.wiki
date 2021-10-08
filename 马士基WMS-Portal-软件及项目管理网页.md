@@ -16,8 +16,8 @@
 
 # 3.动效展示页
 <div  align="left"> 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
 <img src="https://tva1.sinaimg.cn/large/008i3skNgy1gv7mzh6d3ig60b407wqv502.gif" alt="" height="300" align="bottom" />
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
 <img src="https://images.weserv.nl/?url=https://article.biliimg.com/bfs/article/10dd8aca5467c907ae0156d5ae85cbdba157fcb0.png" alt="" height="300" align="bottom" />
 </div>
