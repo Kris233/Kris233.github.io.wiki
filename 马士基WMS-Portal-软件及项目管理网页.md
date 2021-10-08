@@ -15,7 +15,7 @@
 ![](https://images.weserv.nl/?url=https://article.biliimg.com/bfs/article/7319e88e6326b72d9306f3d1fdff9d7398695f8f.png@1e_1c.webp)
 
 # 3.动效展示页
-<div  align="center"> 
-<img src="https://tva1.sinaimg.cn/large/008i3skNgy1gv7mu1k0sug60fg0azb2c02.gif" alt="" height="400" align="bottom" />
+<div  align="left"> 
+<img src="https://tva1.sinaimg.cn/large/008i3skNgy1gv7mzh6d3ig60b407wqv502.gif" alt="" height="400" align="bottom" />
 <img src="https://images.weserv.nl/?url=https://article.biliimg.com/bfs/article/10dd8aca5467c907ae0156d5ae85cbdba157fcb0.png" alt="" height="400" align="bottom" />
 </div>
