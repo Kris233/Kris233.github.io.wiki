@@ -1,7 +1,7 @@
 # 1.登录界面
 ![](https://images.weserv.nl/?url=https://article.biliimg.com/bfs/article/e746cd2deb57ecfb4713397556ce5a97d1aa2ce8.png)
 # 2.首页
-![](https://images.weserv.nl/?url=https://article.biliimg.com/bfs/article/17ef071e4e3f65a8341325d87f58eac749e80727.png)
+![](https://images.weserv.nl/?url=https://article.biliimg.com/bfs/article/819ae87dc5b813f5ce3e92beb601bdf8c267f4d3.png)
 # 3.Continue页面
 ![](https://images.weserv.nl/?url=https://article.biliimg.com/bfs/article/1902acf9b649d0a40dff3215b826b25999c571f0.png)
 # 4.扫描页面
